@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Meliza Lumabas | Virtual Assistant</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: #050510;
+  color: white;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px 40px;
+}
+
+header h1 {
+  color: #00f7ff;
+}
+
+nav a {
+  color: white;
+  margin-left: 20px;
+  text-decoration: none;
+}
+
+.hero {
+  text-align: center;
+  padding: 120px 20px;
+}
+
+.hero h2 {
+  font-size: 2.5rem;
+  background: linear-gradient(90deg,#00f7ff,#ff00ff,#00ff88);
+  -webkit-background-clip: text;
+  color: transparent;
+}
+
+.hero p {
+  color: #aaa;
+}
+
+.btn {
+  margin-top: 20px;
+  padding: 12px 25px;
+  border-radius: 25px;
+  border: none;
+  background: linear-gradient(90deg,#00f7ff,#ff00ff);
+  color: black;
+  font-weight: bold;
+  cursor: pointer;
+  text-decoration: none;
+  display: inline-block;
+}
+
+section {
+  padding: 70px 20px;
+  max-width: 1100px;
+  margin: auto;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px,1fr));
+  gap: 20px;
+}
+
+.card {
+  background: #0f0f1a;
+  padding: 15px;
+  border-radius: 12px;
+  border: 1px solid #1f1f2e;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  border-color: #00f7ff;
+}
+
+.card img {
+  width: 100%;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+
+.badge {
+  display: inline-block;
+  padding: 8px 15px;
+  border-radius: 20px;
+  border: 1px solid #00f7ff;
+  margin: 5px;
+}
+
+/* CONTACT BUTTONS */
+.contact-btn {
+  display: inline-block;
+  margin: 10px 10px 0 0;
+  padding: 10px 20px;
+  border-radius: 20px;
+  background: linear-gradient(90deg,#00f7ff,#ff00ff);
+  color: black;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  color: gray;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>Meliza</h1>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#portfolio">Portfolio</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <h2 id="typing"></h2>
+  <p>I help businesses grow online, stay organized, and save time 🚀</p>
+</section>
+
+<section id="about">
+  <h2>About Me</h2>
+  <p>
+    Hi! I'm <b>Meliza Lumabas</b>, a Virtual Assistant specializing in Social Media Management and Administrative Support.
+  </p>
+</section>
+
+<section id="services">
+  <h2>My Services</h2>
+
+  <div>
+    <span class="badge">Social Media Management</span>
+    <span class="badge">Content Creation</span>
+    <span class="badge">Inbox Management</span>
+    <span class="badge">Calendar Scheduling</span>
+    <span class="badge">Admin Support</span>
+  </div>
+</section>
+
+<section id="portfolio">
+  <h2>Sample Work</h2>
+
+  <div class="grid">
+
+    <div class="card">
+      <img src="Screenshot (120).png" alt="Instagram Post">
+      <h3>Post Scheduling </h3>
+      <p>Sample Work for Post Scheduling to Facebook & Instagram</p>
+    </div>
+
+    <div class="card">
+      <img src="1.png" alt="Facebook Post">
+      <h3>Facebook Content</h3>
+      <p>Sample Work for Facebook Post & Instagram</p>
+    </div>
+
+    <div class="card">
+      <img src="Screenshot (88).png" alt="Email Sorting">
+      <h3>Email Sorting</h3>
+      <p>Sample Work for Email Sorting.</p>
+    </div>
+
+    <div class="card">
+      <img src="Screenshot (124).png" alt="Content Calendar">
+      <h3>Content Calendar</h3>
+      <p>Sample Work for Transcription.</p>
+    </div>
+
+  </div>
+</section>
+
+<!-- ✅ FIXED CONTACT SECTION -->
+<section id="contact">
+  <h2>Contact Me</h2>
+
+ <a href="https://mail.google.com/mail/?view=cm&fs=1&to=meliza.lumabasva@gmail.com" 
+   target="_blank" 
+   class="contact-btn">
+   Send Me an Email
+</a>
+
+  <!-- FACEBOOK BUTTON (WORKING) -->
+  <a href="https://www.facebook.com/meliza.lumabas.2024" target="_blank" class="contact-btn">
+    Message Me on Facebook
+  </a>
+
+</section>
+
+<footer>
+  <p>© 2026 Meliza Lumabas</p>
+</footer>
+
+<script>
+const text = "Virtual Assistant | Social Media Manager";
+let i = 0;
+
+function typing() {
+  if (i < text.length) {
+    document.getElementById("typing").innerHTML += text.charAt(i);
+    i++;
+    setTimeout(typing, 50);
+  }
+}
+
+typing();
+</script>
+
+</body>
+</html>
